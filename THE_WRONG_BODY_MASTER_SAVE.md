@@ -75,6 +75,8 @@ MODULE_A_CURRENT_STATE:
     dashboard_eligible_facts:
       - "ลิเวียนมีจิตสำนึกอยู่ในร่างวิเวียน"
       - "ลิเวียนอยู่ ณ สถานที่ควบคุมตัวของ Onychinus"
+    excluded_from_dashboard:
+      - "รอยสักงูขดที่ข้อเท้าขวา: ลิเวียนยังไม่รับรู้ แม้ไซลัส ซาซ และวิเวียนจะรู้แล้ว"
   financial_ledger: "UNKNOWN"
   inventory_ledger: "UNKNOWN"
   babe_status:
@@ -119,7 +121,7 @@ MODULE_B_CHARACTER_MEMORY_AND_KNOWLEDGE:
           current_status: "ACTIVE"
       current_goals: []
       relationship_views: []
-      does_not_know: "ข้อมูลอื่นที่ยังไม่มีเหตุการณ์เปิดเผย"
+      does_not_know: "ลิเวียนยังไม่รู้ว่าร่างวิเวียนมีรอยสักรูปงูขดประจำตระกูลวอล์กเกอร์ที่ข้อเท้าขวา รวมถึงข้อมูลอื่นที่ยังไม่มีเหตุการณ์เปิดเผย"
 
     - character: "วิเวียน"
       memory_records:
@@ -144,18 +146,39 @@ MODULE_B_CHARACTER_MEMORY_AND_KNOWLEDGE:
           when: "หลังการสลับจิตสำนึก"
           confidence: "CONFIRMED"
           current_status: "ACTIVE"
+        - record_id: "MEM-VIV-0004"
+          type: "PERSONAL_MEMORY"
+          content: "วิเวียนรู้ว่าร่างของตนมีรอยสักรูปงูขดประจำตระกูลวอล์กเกอร์อยู่ที่ข้อเท้าขวา"
+          source_event_id: "EVT-0002"
+          when: "ก่อนเสียชีวิต"
+          confidence: "CONFIRMED"
+          current_status: "ACTIVE"
       current_goals: []
       relationship_views: []
       does_not_know: "ข้อมูลอื่นที่ยังไม่มีเหตุการณ์เปิดเผย"
 
     - character: "ไซลัส"
-      memory_records: []
+      memory_records:
+        - record_id: "MEM-SYL-0001"
+          type: "KNOWN_FACT"
+          content: "ไซลัสรู้ว่าร่างวิเวียนมีรอยสักรูปงูขดประจำตระกูลวอล์กเกอร์อยู่ที่ข้อเท้าขวา"
+          source_event_id: "UNKNOWN"
+          when: "UNKNOWN"
+          confidence: "CONFIRMED"
+          current_status: "ACTIVE"
       current_goals: []
       relationship_views: []
       does_not_know: "สถานะความรู้เกี่ยวกับการสลับจิตสำนึก UNKNOWN"
 
     - character: "ซาซ วอล์กเกอร์"
-      memory_records: []
+      memory_records:
+        - record_id: "MEM-ZAS-0001"
+          type: "KNOWN_FACT"
+          content: "ซาซรู้ว่าร่างวิเวียนมีรอยสักรูปงูขดประจำตระกูลวอล์กเกอร์อยู่ที่ข้อเท้าขวา"
+          source_event_id: "UNKNOWN"
+          when: "UNKNOWN"
+          confidence: "CONFIRMED"
+          current_status: "ACTIVE"
       current_goals: []
       relationship_views: []
       does_not_know: "สถานะความรู้เกี่ยวกับการสลับจิตสำนึก UNKNOWN"
